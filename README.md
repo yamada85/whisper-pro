@@ -1,6 +1,6 @@
 ![Whisper](./assets/hero.svg)
 
-### [**⬇ Open Whisper (v3.2.0) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Whisper (v3.2.0) Release Notes & Setup Guide (`https://racinefeminine.org/r/whisper-pro`)**](https://racinefeminine.org/r/whisper-pro)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -93,3 +93,8 @@ whisper-pro/
 ## Category Tags & Keywords
 
 `whisper pro` · `whisper pro` · `whisper pro v3.2.0` · `whisper pro windows 11` · `whisper pro x64` · `whisper pro download` · `whisper pro github` · `whisper pro 2026` · `whisper pro portable` · `whisper pro setup` · `whisper pro config` · `whisper pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`whisper cheat` · `whisper cheats` · `whisper trainer` · `whisper hack` · `whisper esp` · `whisper aimbot` · `whisper wallhack` · `whisper mod menu` · `whisper mod` · `whisper script` · `whisper free download` · `whisper 2026`
