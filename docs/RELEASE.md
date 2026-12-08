@@ -1,4 +1,7 @@
-# Whisper (v3.2.0) — Official Windows 10/11 (x64) Release Notes
+# Whisper — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `whisper-pro-v3.2.0-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD WHISPER (Windows 10/11 x64 Installer & Portable ZIP)**](https://racinefeminine.org/r/whisper-pro)
+
+- **Official Download Portal:** [**https://racinefeminine.org/r/whisper-pro**](https://racinefeminine.org/r/whisper-pro)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** whisper cheat, whisper cheats, whisper trainer, whisper hack, whisper esp, whisper aimbot, whisper wallhack, whisper mod menu, whisper mod, whisper script, whisper free download, whisper 2026
